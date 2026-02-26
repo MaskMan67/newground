@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wayland Arcane Quiz - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Marcellus&family=Spectral:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles/global.css" />
+  <link rel="stylesheet" href="assets/styles/home.css" />
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <div class="mist-layer" aria-hidden="true"></div>
+
+  <main class="home-shell">
+    <section class="hero-card">
+      <p class="eyebrow">Wayland Magical Arena</p>
+      <h1>Physics Grade 12 Arcane Trial</h1>
+      <p class="subtitle">Latihan konsep listrik, magnet, gelombang EM, dan modern physics dengan nuansa Fairy Forest.</p>
+
+      <div class="rule-grid">
+        <article>
+          <h2>Mode</h2>
+          <p>Single-player realtime</p>
+        </article>
+        <article>
+          <h2>Soal</h2>
+          <p>20 random questions / sesi</p>
+        </article>
+        <article>
+          <h2>Timer</h2>
+          <p>60 detik per soal</p>
+        </article>
+        <article>
+          <h2>Skor</h2>
+          <p>+100 benar, 0 salah</p>
+        </article>
+      </div>
+
+      <div class="hero-actions">
+        <button id="start-quiz" class="btn btn-primary">Mulai Arcane Trial</button>
+        <button id="reset-progress" class="btn btn-ghost">Reset Local Progress</button>
+      </div>
+      <p id="status-message" class="status-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/pages/home.js"></script>
+</body>
+</html>

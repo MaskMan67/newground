@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wayland Arcane Quiz - Result</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Marcellus&family=Spectral:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles/global.css" />
+  <link rel="stylesheet" href="assets/styles/result.css" />
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <div class="mist-layer" aria-hidden="true"></div>
+
+  <main class="result-shell">
+    <section class="summary-card">
+      <p class="eyebrow">Arcane Trial Complete</p>
+      <h1 id="grade-title">Excellent</h1>
+      <p id="summary-text">You solved the magical physics challenge.</p>
+
+      <div class="stat-grid">
+        <article><h2>Score</h2><p id="final-score">0</p></article>
+        <article><h2>Correct</h2><p id="correct-count">0</p></article>
+        <article><h2>Accuracy</h2><p id="accuracy-value">0%</p></article>
+      </div>
+
+      <div class="actions">
+        <button id="play-again" class="btn btn-primary">Main Lagi</button>
+        <a class="btn btn-ghost" href="index.html">Kembali Home</a>
+      </div>
+    </section>
+
+    <section class="review-card">
+      <h2>Review Jawaban</h2>
+      <div id="review-list" class="review-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/pages/result.js"></script>
+</body>
+</html>

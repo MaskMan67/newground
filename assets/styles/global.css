@@ -1,0 +1,117 @@
+﻿:root {
+  --forest-900: #051b14;
+  --forest-800: #0a2a20;
+  --forest-700: #144032;
+  --forest-500: #2b6b4f;
+  --leaf-300: #94d5a8;
+  --moss-200: #b9e7a9;
+  --glow-gold: #f7d77b;
+  --text-main: #e6f8e8;
+  --text-soft: #c5dfcb;
+  --danger: #ff8b8b;
+  --ok: #8de0a5;
+
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --shadow-soft: 0 24px 45px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-main);
+  font-family: "Spectral", Georgia, serif;
+  background: radial-gradient(circle at 10% 10%, #1d4f3d 0%, transparent 28%),
+    radial-gradient(circle at 90% 15%, #184233 0%, transparent 34%),
+    linear-gradient(130deg, var(--forest-900), var(--forest-800) 45%, #102d23);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.02em;
+}
+
+p,
+a,
+button {
+  font-family: "Marcellus", serif;
+}
+
+.sky-glow,
+.mist-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sky-glow {
+  background: radial-gradient(circle at 30% 18%, rgba(247, 215, 123, 0.2), transparent 42%),
+    radial-gradient(circle at 72% 70%, rgba(148, 213, 168, 0.16), transparent 40%);
+  animation: breath 9s ease-in-out infinite alternate;
+}
+
+.mist-layer {
+  opacity: 0.2;
+  background-image: repeating-linear-gradient(
+    130deg,
+    rgba(255, 255, 255, 0.07) 0,
+    rgba(255, 255, 255, 0.07) 1px,
+    transparent 1px,
+    transparent 16px
+  );
+}
+
+.btn {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.75rem 1.45rem;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  color: #183026;
+  background: linear-gradient(120deg, var(--glow-gold), #f0f7a6);
+  box-shadow: 0 10px 25px rgba(247, 215, 123, 0.25);
+}
+
+.btn-ghost {
+  color: var(--text-main);
+  background: rgba(10, 42, 32, 0.45);
+  border: 1px solid rgba(185, 231, 169, 0.28);
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes breath {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 640px) {
+  .btn {
+    width: 100%;
+  }
+}
